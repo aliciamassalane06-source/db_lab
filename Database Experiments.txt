@@ -1,0 +1,10 @@
+Database Experiments
+
+Experiment 10:
+Views, joins, aggregate functions and foreign keys.
+
+Experiment 11:
+Constraints, primary keys, foreign keys, GRANT and REVOKE.
+
+Experiment 12:
+Embedded SQL, MySQL variables, stored procedures and cursors.
