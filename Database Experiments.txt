@@ -8,3 +8,5 @@ Constraints, primary keys, foreign keys, GRANT and REVOKE.
 
 Experiment 12:
 Embedded SQL, MySQL variables, stored procedures and cursors.
+
+xoxo.
